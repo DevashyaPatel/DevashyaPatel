@@ -9,8 +9,7 @@ I help teams find and fix risk before it becomes an incident, across cloud, appl
 **Location:** Dallas, TX. Open to relocation anywhere in the USA
 
 Email: devashyapatel999@gmail.com
-LinkedIn: https://www.linkedin.com/in/devashya-patel-1b34a33b9
-GitHub: https://github.com/DevashyaPatel
+  LinkedIn: https://www.linkedin.com/in/devashya-patel-1b34a33b9
 
 ## What I do
 
