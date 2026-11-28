@@ -9,7 +9,8 @@ I help teams find and fix risk before it becomes an incident, across cloud, appl
 **Location:** Dallas, TX. Open to relocation anywhere in the USA
 
 Email: devashyapatel999@gmail.com
-  LinkedIn: https://www.linkedin.com/in/devashya-patel-1b34a33b9
+LinkedIn: https://www.linkedin.com/in/devashya-patel-1b34a33b9
+GitHub: https://github.com/DevashyaPatel
 
 ## What I do
 
@@ -20,7 +21,7 @@ Email: devashyapatel999@gmail.com
 - **Third-party risk:** vendor due diligence for 10+ vendors, security documentation review
 - **Security operations:** Splunk SIEM triage, incident-response tabletop exercises, phishing simulations and security-awareness training
 
-## Featured project
+## Featured projects
 
 ### Cloud Misconfiguration Risk Scanner (AWS)
 
@@ -34,9 +35,12 @@ A full-stack AWS scanner that finds misconfigurations, scores the risk, maps eve
 
 ### LLM Security Risk Assessment and Defense Framework
 
+[DevashyaPatel/llm-security-risk-assessment-defense-framework](https://github.com/DevashyaPatel/llm-security-risk-assessment-defense-framework)
+
 Threat modelling and defence controls for an LLM-based application, covering prompt injection, sensitive-data exposure, and insecure input handling. Input validation, PII redaction, risk scoring, and output validation, mapped to NIST CSF and ISO 27001.
 
-Repo coming to this profile next. This is the second project on my cybersecurity resume.
+- 7 prompt injection categories blocked fail secure, 8 PII types masked before the LLM, risk scoring with NIST SP 800-30
+- Stack: Python, FastAPI, Groq (Llama 3.3 70b), React
 
 ## Tools and platforms
 
